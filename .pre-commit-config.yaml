@@ -2,10 +2,10 @@ repos:
   - repo: local
     hooks:
       - id: reasonspace-links
-        name: check the proof index and refresh README links
+        name: check the proof index and refresh documentation links
         entry: python3 -S tools/proof_index.py
         language: system
-        files: ^(README\.md|proof-index\.tsv|ReasonSpace/.*\.lean|tools/proof_index\.py)$
+        files: ^((README|PROOF)\.md|proof-index\.tsv|ReasonSpace/.*\.lean|tools/proof_index\.py)$
         pass_filenames: false
       - id: lean-no-sorry
         priority: 50
