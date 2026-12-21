@@ -80,8 +80,9 @@ automation:
         statement and drafting of the submission metadata.
   notes: >-
     Max Kanat-Alexander directed the project. The informal paper identifies
-    sections written with AI assistance. The mathematical companion credits
-    GPT-6.3 Astra. Agent assistance included writing and checking Lean proofs.
+    a few sections written with AI assistance. The mathematical companion
+    credits GPT-6.3 Astra. Agent assistance included writing and checking
+    Lean proofs.
 
 fidelity:
   divergences: >-
@@ -96,6 +97,5 @@ review:
   notes: >-
     Max Kanat-Alexander scanned the Lean code and the mathematical
     formalization (formalized.md) for obvious errors. This was a preliminary
-    review. Lean checks the proofs, and
-    lake test audits assumptions, conclusions, dependencies and proof-index
-    coverage in the library.
+    review. Lean checks the proofs, and lake test audits assumptions,
+    conclusions, dependencies and proof-index coverage in the library.
