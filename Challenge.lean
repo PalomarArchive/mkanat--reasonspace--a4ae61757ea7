@@ -69,6 +69,9 @@ open Term
 universe u
 variable {I : Type u}
 
+-- The library defines occurs and Term.eval in separate modules. Keep Lean's
+-- matcher for this predicate separate here too, so Comparator sees the same names.
+set_option bootstrap.genMatcherCode false in
 /-- The label occurs at a leaf of the description. -/
 def occurs (i : I) : Term I → Prop
   | point j => j = i
