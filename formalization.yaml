@@ -96,5 +96,4 @@ review:
   notes: >-
     No independent human review is claimed. Lean checks the proofs, and
     lake test audits assumptions, conclusions, dependencies and proof-index
-    coverage in the library. The two deliberate Challenge placeholders are
-    excluded from the proof counts.
+    coverage in the library.
