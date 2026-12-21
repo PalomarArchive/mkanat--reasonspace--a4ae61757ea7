@@ -14,3 +14,5 @@ repos:
         language: pygrep
         types_or: [file]
         files: \.lean$
+        # Comparator requires a separate statement file with deliberate proof holes.
+        exclude: ^Challenge\.lean$

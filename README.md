@@ -112,6 +112,22 @@ find ReasonSpace -name '*.lean' | sort | while read -r file; do
 done
 ```
 
+## Palomar
+
+[Challenge.lean](Challenge.lean) states the two results using only Mathlib.
+[Solution.lean](Solution.lean) proves them using the library. The two
+`sorry` placeholders belong only to the Challenge. Run
+`lake build Challenge Solution` to compile the modules separately.
+
+- `representationIff` characterizes the comparison systems that admit an
+  injective Euclidean drawing of the stated dimension.
+- `globalOrder` shows how to compare any two label pairs from those answers.
+  For disjoint pairs AB and CD, ask at the join AC about the joins BC and AD.
+  In every drawing the distances in this question are half of AB and CD.
+
+[comparator.json](comparator.json) selects both theorems for comparison.
+[formalization.yaml](formalization.yaml) describes the scope and sources.
+
 ## Updating the proof index
 
 Run `python3 tools/proof_index.py` to refresh declaration links in the README
