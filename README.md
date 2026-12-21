@@ -126,8 +126,8 @@ formalization when updating the submodule in the axioms repository.
 In either document, use a reference link such as `[Laws][ReasonSpace.Paper.Laws]`
 with a definition at the end of the file.
 
-[ReasonSpace.Paper.Independence.domain_agrees_on_questions]: ReasonSpace/Independence/Theorem.lean#L48
-[ReasonSpace.Paper.Independence.independent]: ReasonSpace/Independence/Theorem.lean#L11
-[ReasonSpace.Paper.Laws]: ReasonSpace/Foundations/Questions.lean#L139
-[ReasonSpace.Paper.Rules]: ReasonSpace/Language/Comparisons.lean#L38
-[ReasonSpace.Paper.euclideanRepresentation]: ReasonSpace/Representation/Theorem.lean#L51
+[ReasonSpace.Paper.Independence.domain_agrees_on_questions]: ReasonSpace/Independence/Theorem.lean#L52
+[ReasonSpace.Paper.Independence.independent]: ReasonSpace/Independence/Theorem.lean#L15
+[ReasonSpace.Paper.Laws]: ReasonSpace/Foundations/Questions.lean#L143
+[ReasonSpace.Paper.Rules]: ReasonSpace/Language/Comparisons.lean#L42
+[ReasonSpace.Paper.euclideanRepresentation]: ReasonSpace/Representation/Theorem.lean#L55

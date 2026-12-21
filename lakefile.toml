@@ -1,8 +1,6 @@
 name = "reasonSpace"
 defaultTargets = ["ReasonSpace"]
 testDriver = "Audit"
-# These libraries use traditional imports throughout their public proofs.
-allowNonModules = true
 
 [leanOptions]
 autoImplicit = false

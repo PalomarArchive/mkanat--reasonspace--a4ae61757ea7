@@ -1,6 +1,10 @@
-import ReasonSpace.Consequences.Decisions.Model
-import ReasonSpace.Consequences.Decisions.RationalWitness
-import Mathlib.NumberTheory.Real.GoldenRatio
+module
+
+public import ReasonSpace.Consequences.Decisions.Model
+public import ReasonSpace.Consequences.Decisions.RationalWitness
+public import Mathlib.NumberTheory.Real.GoldenRatio
+
+@[expose] public section
 
 /-! Paper §53.2. The four questions use only finite Collections. The golden
 ratio enters the proof of what the answers force in a representation. -/
