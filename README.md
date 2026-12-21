@@ -1,8 +1,8 @@
 # ReasonSpace
 
 Lean 4.36 and mathlib proofs for
-[Space From Reason Alone](https://github.com/mkanat/axioms/blob/3403c487575b4b7f32f680ae05c3d38b8cada3ae/space/space_from_reason_alone.md). The
-[mathematical formalization](https://github.com/mkanat/axioms/blob/3403c487575b4b7f32f680ae05c3d38b8cada3ae/space/formalized.md) contains the definitions,
+[Space From Reason Alone](https://github.com/mkanat/axioms/blob/main/space/space_from_reason_alone.md). The
+[mathematical formalization](https://github.com/mkanat/axioms/blob/main/space/formalized.md) contains the definitions,
 axioms, proofs and an index of the Lean results.
 
 The Lean code and tools are available under the [Apache License 2.0](LICENSE).
@@ -195,7 +195,7 @@ the result on descriptions.
 
 ## From answers to geometry
 
-The [proof index](https://github.com/mkanat/axioms/blob/3403c487575b4b7f32f680ae05c3d38b8cada3ae/space/formalized.md#lean-proof-index) follows T1–T10. Start
+The [proof index](https://github.com/mkanat/axioms/blob/main/space/formalized.md#lean-proof-index) follows T1–T10. Start
 with the entries there for the statements of the results. A lemma named
 `RepresentsAll.*` works inside a particular drawing. When a result needs lengths
 or dimensions, [`Laws.model`][ReasonSpace.Paper.Laws.model] chooses a drawing
