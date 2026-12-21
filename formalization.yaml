@@ -92,8 +92,10 @@ fidelity:
     totality or local transitivity follows without the corresponding rules.
 
 review:
-  status: unchecked
+  status: self-assessed
   notes: >-
-    No independent human review is claimed. Lean checks the proofs, and
+    Max Kanat-Alexander scanned the Lean code and the mathematical
+    formalization (formalized.md) for obvious errors. This was a preliminary
+    review. Lean checks the proofs, and
     lake test audits assumptions, conclusions, dependencies and proof-index
     coverage in the library.
