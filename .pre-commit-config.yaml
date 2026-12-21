@@ -1,0 +1,16 @@
+repos:
+  - repo: local
+    hooks:
+      - id: reasonspace-links
+        name: check the proof index and refresh README links
+        entry: python3 -S tools/proof_index.py
+        language: system
+        files: ^(README\.md|proof-index\.tsv|ReasonSpace/.*\.lean|tools/proof_index\.py)$
+        pass_filenames: false
+      - id: lean-no-sorry
+        priority: 50
+        name: no sorry, admit, or debugging commands in Lean
+        entry: '\bsorry\b|^\s*admit\b|^\s*#(eval|check|print|reduce|synth|exit)\b'
+        language: pygrep
+        types_or: [file]
+        files: \.lean$

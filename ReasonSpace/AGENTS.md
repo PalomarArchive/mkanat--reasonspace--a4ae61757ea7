@@ -1,2 +1,1 @@
-Do not edit or add anything to space/lean/ unless you are working on the papers
-in the space/ directory.
+Work on these proofs only when working on ReasonSpace or its papers.

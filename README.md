@@ -1,9 +1,12 @@
 # ReasonSpace
 
 Lean 4.36 and mathlib proofs for
-[Space From Reason Alone](../../space_from_reason_alone.md). The
-[mathematical formalization](../../formalized.md) contains the definitions,
+[Space From Reason Alone](https://github.com/mkanat/axioms/blob/3403c487575b4b7f32f680ae05c3d38b8cada3ae/space/space_from_reason_alone.md). The
+[mathematical formalization](https://github.com/mkanat/axioms/blob/3403c487575b4b7f32f680ae05c3d38b8cada3ae/space/formalized.md) contains the definitions,
 axioms, proofs and an index of the Lean results.
+
+The Lean code and tools are available under the [Apache License 2.0](LICENSE).
+The linked papers are published separately under CC BY 4.0.
 
 ## Where to start
 
@@ -108,25 +111,16 @@ done
 
 ## Updating the proof index
 
-The pre-commit hook in `axioms` checks and refreshes links in
-`space/formalized.md` and in this README when the proof files, index, link tool
-or either document change. It scans top-level Lean names and namespace scopes.
-It rejects missing, duplicate or unregistered proof links. For a new entry, add
-a unique caption and fully qualified declaration name separated by a tab to
-`proof-index.tsv`, and put `[caption](lean)` in the paper. In this README, link
-to a declaration with a reference link such as `[Laws][ReasonSpace.Paper.Laws]`
-and a definition
-`[ReasonSpace.Paper.Laws]: ReasonSpace/Foundations/Questions.lean#L1` at the
-end. The tool corrects the line. For a moved declaration with the same name,
-just refresh the links.
+Run `python3 tools/proof_index.py` to refresh declaration links in this README.
+Use `--check` for a read-only check, or `--json` to print a mapping from
+paper captions to relative source paths and lines. Install the optional
+hooks with `prek install` to check the index on commit.
 
-From the `axioms` repository root, refresh before rebuilding the paper. Add
-`--check` to the first command for a read-only check.
-
-```sh
-python3 tools/space_proof_index.py
-python3 tools/latex/build.py space/formalized.md
-```
+For a new paper entry, add a unique caption and fully qualified declaration
+name separated by a tab to `proof-index.tsv`. Add `[caption](lean)` in the
+formalization when updating the submodule in the axioms repository.
+In this README, use a reference link such as `[Laws][ReasonSpace.Paper.Laws]`
+with a definition at the end of the file.
 
 ## What the theorem assumes
 
@@ -201,7 +195,7 @@ the result on descriptions.
 
 ## From answers to geometry
 
-The [proof index](../../formalized.md#lean-proof-index) follows T1–T10. Start
+The [proof index](https://github.com/mkanat/axioms/blob/3403c487575b4b7f32f680ae05c3d38b8cada3ae/space/formalized.md#lean-proof-index) follows T1–T10. Start
 with the entries there for the statements of the results. A lemma named
 `RepresentsAll.*` works inside a particular drawing. When a result needs lengths
 or dimensions, [`Laws.model`][ReasonSpace.Paper.Laws.model] chooses a drawing
